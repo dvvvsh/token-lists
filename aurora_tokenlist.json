@@ -1,10 +1,10 @@
 {
   "name": "Aurora Wallet Tokens",
-  "timestamp": "2026-12-14T21:47:00Z",
+  "timestamp": "2026-12-14T21:52:04Z",
   "version": {
     "major": 1,
     "minor": 0,
-    "patch": 0
+    "patch": 1
   },
   "keywords": [
     "aurora",
@@ -679,13 +679,6 @@
     },
     {
       "chainId": 1313161554,
-      "address": "0x794c979ea09Be49624C87E0ae9F0E0c3753a3e6a",
-      "name": "OSSDAO Open Source Software DAO - OSSDAO.ORG",
-      "symbol": "OSS",
-      "decimals": 18
-    },
-    {
-      "chainId": 1313161554,
       "address": "0x0fAD0ED848A7A16526E8a7574e418B015Dbf41B5",
       "name": "PAD",
       "symbol": "PAD",
@@ -851,13 +844,6 @@
       "name": "Trisolaris LP Token",
       "symbol": "TLP",
       "decimals": 18
-    },
-    {
-      "chainId": 1313161554,
-      "address": "0xfc7F11Bb0d97d9db1f701eEA0fDE611536F1EB5F",
-      "name": "Thetanuts Cash Settled Covered Call Vault NEAR USD",
-      "symbol": "TN-CSCCv1-NEARUSD",
-      "decimals": 24
     },
     {
       "chainId": 1313161554,
