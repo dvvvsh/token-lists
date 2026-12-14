@@ -1,0 +1,1017 @@
+{
+  "name": "Aurora Wallet Tokens",
+  "timestamp": "2026-12-14T21:56:30.828737Z",
+  "version": {
+    "major": 1,
+    "minor": 0,
+    "patch": 3
+  },
+  "keywords": [
+    "aurora",
+    "erc20",
+    "wallet"
+  ],
+  "tokens": [
+    {
+      "chainId": 1313161554,
+      "address": "0x1FaD1C94E622f892a3F29796f9981D89571974c5",
+      "name": "Flare Gaming Token",
+      "symbol": "2FLR",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x2BAe00C8BC1868a5F7a216E881Bae9e662630111",
+      "name": "Allbridge",
+      "symbol": "ABR",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x8b1357F1896F070B47472949B79Bc5d380D4FA5B",
+      "name": "SmartPad staking",
+      "symbol": "aPAD",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x2835F09c2629aC7fc948D7f3Da82cb2F748eDE24",
+      "name": "Pret Aurora Market DAI",
+      "symbol": "apDAI",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x44aF68700182F2006116308EE9Fa6769f92C2039",
+      "name": "Pret Aurora Market DAI",
+      "symbol": "apDAI",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x4ad8f629601dDC79d5F7f41D712D0659C1772717",
+      "name": "Pret Aurora Market DAI",
+      "symbol": "apDAI",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x8Ae7BD6a0fC9D94a9160eA9F7cF4dD941BC6cA30",
+      "name": "Pret Aurora Market DAI",
+      "symbol": "apDAI",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x953abf3B200E9C519297896BB360d80737F84694",
+      "name": "Pret Aurora Market DAI",
+      "symbol": "apDAI",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0xA8911Bbd26C6C8fc2b91d665FC3Dd899AB94808E",
+      "name": "Pret Aurora Market DAI",
+      "symbol": "apDAI",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0xeE2d3728145d860A56d122eeEFEAaE955aBa40fD",
+      "name": "Pret Aurora Market DAI",
+      "symbol": "apDAI",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x48687fB162A735a3FedD47a98Fcbf58Be3ed4538",
+      "name": "AuroraShibaMoon",
+      "symbol": "aSHIBAm",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0xC4bdd27c33ec7daa6fcfd8532ddB524Bf4038096",
+      "name": "Luna Terra",
+      "symbol": "atLUNA",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x5ce9F0B6AFb36135b5ddBF11705cEB65E634A9dC",
+      "name": "UST Terra",
+      "symbol": "atUST",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x075BBD43eCA5dBdD98B054Eb3D628ce175940Ee1",
+      "name": "AuroraToken",
+      "symbol": "AURORA",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x0FC316D1ddBD3E24E783eF3c5bB91B0285B23804",
+      "name": "AuroraToken",
+      "symbol": "AURORA",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x22d7f6390F723741bf5a315d7302b01992678902",
+      "name": "AURORA",
+      "symbol": "AURORA",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x3921c1E56072bE625Df05ab202C87578cE6d4E63",
+      "name": "AuroraToken",
+      "symbol": "AURORA",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x406a15592Baad082b54Bed5a2C92e000E8Aaa017",
+      "name": "AuroraToken",
+      "symbol": "AURORA",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x8BEc47865aDe3B172A928df8f990Bc7f2A3b9f79",
+      "name": "Aurora",
+      "symbol": "AURORA",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x96b91F0535D1d60eC043969632b01CCB5DECFd9f",
+      "name": "AuroraToken",
+      "symbol": "AURORA",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x96C5047a6dfcB1b0246Ff809a5055D12E0140988",
+      "name": "AuroraToken",
+      "symbol": "AURORA",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0xa1D24C06cD3Ea38168bb2Ef046F7B01F4eAA6F35",
+      "name": "AuroraToken",
+      "symbol": "AURORA",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0xA4C2177309b336CB98A2f127Ac034959a91eE710",
+      "name": "AuroraToken",
+      "symbol": "AURORA",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0xe436d369001E83b3F37776cDf43683B3CdCF1bFD",
+      "name": "AuroraToken",
+      "symbol": "AURORA",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x0097782026b72d56D6a3466eE9b309F56C42B435",
+      "name": "Aurora LPs",
+      "symbol": "Aurora-LP",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x203dA66980f418D1710b9653b96717D571153A52",
+      "name": "Aurora LPs",
+      "symbol": "Aurora-LP",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x20D4521C56bd012Aa0a123Ca2c310A7FFa69b5d5",
+      "name": "Aurora LPs",
+      "symbol": "Aurora-LP",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x30C3D6C114a350026ea0aa770788374Ad6c6f765",
+      "name": "Aurora LPs",
+      "symbol": "Aurora-LP",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x44C3B9754E910ab7c6981376d4623974778E1cd9",
+      "name": "Aurora LPs",
+      "symbol": "Aurora-LP",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x6345245d1A263828698d031a573ED202D4e00a50",
+      "name": "Aurora LPs",
+      "symbol": "Aurora-LP",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x8F0183767AEEf065333a1e470FAB352c5dfcb4a8",
+      "name": "Aurora LPs",
+      "symbol": "Aurora-LP",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0xae36762DF6e661F4a1b09f0B6D734937FaCb8495",
+      "name": "Aurora LPs",
+      "symbol": "Aurora-LP",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0xda0B3D1287Cdb31A64330f435e60F6034B69B487",
+      "name": "Aurora LPs",
+      "symbol": "Aurora-LP",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0xe144628445a18dA5038557Abe50Ae71e9F36641B",
+      "name": "Aurora LPs",
+      "symbol": "Aurora-LP",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0xf71F6F2D971f3AA4DF4d8D7dAD78e4FcE79038fB",
+      "name": "Aurora LPs",
+      "symbol": "Aurora-LP",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x3b4f94f00d2Bb4e89aC7Da2EF2f7d563A46BA833",
+      "name": "aUSD",
+      "symbol": "aUSD",
+      "decimals": 8
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x06851D5C07bF2bf12445858925f78a244a9b1257",
+      "name": "aUSDO",
+      "symbol": "aUSDO",
+      "decimals": 8
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x293074789b247cab05357b08052468B5d7A23c5a",
+      "name": "aUSDO",
+      "symbol": "aUSDO",
+      "decimals": 8
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x48b29c964950924B920C4C16F61E6D98B2043209",
+      "name": "aUSDO",
+      "symbol": "aUSDO",
+      "decimals": 8
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0xA09121CE609C9b6c9E4E9B1ee87f135f63759F2e",
+      "name": "aUSDO",
+      "symbol": "aUSDO",
+      "decimals": 8
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0xCCAa4e7E27Ba5e351bfc8878d4bEE2B05404ea1e",
+      "name": "AUSDO",
+      "symbol": "AUSDO",
+      "decimals": 8
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0xd731aFe714210661fd9f7cc39e5B9C8185721B51",
+      "name": "aUSDO",
+      "symbol": "aUSDO",
+      "decimals": 8
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x3195949f267702723bc614cAE037cdc8D1E94786",
+      "name": "auSTNEAR",
+      "symbol": "auSTNEAR",
+      "decimals": 8
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x6Ea6C03061bDdCE23d4Ec60B6E6e880c33d24dca",
+      "name": "auTRI",
+      "symbol": "auTRI",
+      "decimals": 8
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x4f0d864b1ABf4B701799a0b30b57A22dFEB5917b",
+      "name": "auUSDC",
+      "symbol": "auUSDC",
+      "decimals": 8
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x80A16016cC4A2E6a2CACA8a4a498b1699fF0f844",
+      "name": "Avalanche",
+      "symbol": "AVAX",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0xfB9230c3B378453E7F31a1340c341E08702E6A54",
+      "name": "B4B Coin",
+      "symbol": "B4BC",
+      "decimals": 6
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x4148d2Ce7816F0AE378d98b40eB3A7211E1fcF0D",
+      "name": "BlueBit Token",
+      "symbol": "BBT",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x218c3c3D49d0E7B37aff0D8bB079de36Ae61A4c0",
+      "name": "beefy.finance",
+      "symbol": "BIFI",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0xafE0d6ca6AAbB43CDA024895D203120831Ba0370",
+      "name": "BINARIS",
+      "symbol": "BINARIS",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0xF8eF0DbF67E124f90888660ce7Bbd8BaAaB0F2AF",
+      "name": "biubiu.tools",
+      "symbol": "biubiu.tools",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x12c87331f086c3C926248f964f8702C0842Fd77F",
+      "name": "BRL Token",
+      "symbol": "BRL",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x9f1F933C660a1DC856F0E0Fe058435879c5CCEf0",
+      "name": "Bastion",
+      "symbol": "BSTN",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0xBa95Fc0c04f49931a18022882A3bf6aCd9280EA9",
+      "name": "CAD",
+      "symbol": "CAD",
+      "decimals": 8
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x461e89d93dC9d5F5A611cA10F24405F7d61C2130",
+      "name": "Bastion NEAR",
+      "symbol": "cNEAR",
+      "decimals": 8
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0xFd0ee836210dCcF8cAD0f198DD6a05917824c310",
+      "name": "Carbon Protocol CNEAR Token",
+      "symbol": "CNEAR",
+      "decimals": 24
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x026ddA7F0F0A2E42163C9c80D2a5b6958E35fc49",
+      "name": "Crafting Finance",
+      "symbol": "CRF",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x6E2dbc1eaa9EEbbEc39C489d32657593cA1D4F48",
+      "name": "Bastion USD Coinbase",
+      "symbol": "cUSDC",
+      "decimals": 8
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0xe5308dc623101508952948b141fD9eaBd3337D99",
+      "name": "Bastion USD Coinbase",
+      "symbol": "cUSDC",
+      "decimals": 8
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x3D42526fceCADe4a51Af0C944D0a5F8b8dEFF8Bb",
+      "name": "Bastion cUSDC/cUSDT LP",
+      "symbol": "cUSDCcUSDTLP",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x01D9E7f87F926DC1873cCf62c032E0373F87280e",
+      "name": "Bastion Tether USD",
+      "symbol": "cUSDT",
+      "decimals": 8
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x845E15A441CFC1871B7AC610b0E922019BaD9826",
+      "name": "Bastion Tether USD",
+      "symbol": "cUSDT",
+      "decimals": 8
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0xDb0a5cb48F34e0fF8B36a954CDE2964DC38246D0",
+      "name": "Bastion Tether USD",
+      "symbol": "cUSDT",
+      "decimals": 8
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0xF37969103212a246eA3C03EEcF680614b9D0536f",
+      "name": "Bastion Wrapped BTC",
+      "symbol": "cWBTC",
+      "decimals": 8
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0xe3520349F477A5F6EB06107066048508498A291b",
+      "name": "Dai Stablecoin",
+      "symbol": "DAI",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x3cC96714cB5F689E74966713f8CC9D45a873559b",
+      "name": "DLP_3cc96714",
+      "symbol": "DLP",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0xE37012BE97A110500195be3E0491EE5F6eFfb378",
+      "name": "DLP_e37012be",
+      "symbol": "DLP",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x1717E8c534aaad695c9Fe096502e79e4e42f7f6d",
+      "name": "EFC",
+      "symbol": "EFC",
+      "decimals": 24
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0xE9F226a228Eb58d408FdB94c3ED5A18AF6968fE1",
+      "name": "Empyrean",
+      "symbol": "EMPYR",
+      "decimals": 9
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x17cbd9C274e90C537790C51b4015a65cD015497e",
+      "name": "ETHERNAL",
+      "symbol": "ETHERNAL",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0xD5c997724e4b5756d08E6464C01AFbC5F6397236",
+      "name": "FAME",
+      "symbol": "FAME",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x44882713bdd4181BFe8b7b7D6A7d582B3fA1E4E9",
+      "name": "Futuregoldcoin",
+      "symbol": "FCI",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0xDA2585430fEf327aD8ee44Af8F1f989a2A91A3d2",
+      "name": "Frax",
+      "symbol": "FRAX",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0xE4B9e004389d91e4134a28F19BD833cBA1d994B6",
+      "name": "Frax",
+      "symbol": "FRAX",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x4DD3eF2C2cC564045e88AA2bab1118A8557262c3",
+      "name": "Gtps.Finance",
+      "symbol": "GFI",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x5507Ac98DC59E44fC20a061f41263D54441b828D",
+      "name": "GLOBAL TRANSACTION PAYMENT SOLUT",
+      "symbol": "GTPS",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x9427A2a738AffBc5880F0646b5251069c022e525",
+      "name": "Global Transaction Payment Solution",
+      "symbol": "GTPS",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x1aaee8F00D02fcdb10cF1F0caB651dC83318c7AA",
+      "name": "Holdr Governance Token",
+      "symbol": "HLDR",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x277499f4E5CFf34b449B0853125BFfb526420B5e",
+      "name": "Light",
+      "symbol": "LIGHT",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x7dB652D72Bdc0cd93ea8773334852f9169Fee79A",
+      "name": "Marathon OFT",
+      "symbol": "MARA",
+      "decimals": 0
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x6aB6d61428fde76768D7b45D8BFeec19c6eF91A8",
+      "name": "Matic",
+      "symbol": "MATIC",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x4fc0D96f3d70b4D9b75671Ab92e7Be01CaBE3863",
+      "name": "Merkly OFT",
+      "symbol": "MERK",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0xc21Ff01229e982d7c8b8691163B0A3Cb8F357453",
+      "name": "Meta Token",
+      "symbol": "META",
+      "decimals": 24
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x78B65477bBa78fc11735801D559C386611d07529",
+      "name": "Moonflower Farm",
+      "symbol": "MFF",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x26df7D109d9c32feDfc1c2C3c87689C4A9cAF388",
+      "name": "Moonflower Land Eggs",
+      "symbol": "MLE",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x6CAc30b91c58893ff0efEba288E44b6d53C78734",
+      "name": "Moonflower Land Gold",
+      "symbol": "MLG",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x77375a4fDF1b64C0F9Cc0Cd648c9ef787925DA67",
+      "name": "Moonflower Land Iron",
+      "symbol": "MLI",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x0916f455C897bFd40D8f99C27B08115bE85E420F",
+      "name": "Moonflower Land Stone",
+      "symbol": "MLS",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x3F2c12b2D27749a630a430d7600ACbE7aECb25fb",
+      "name": "Moonflower Land Wood",
+      "symbol": "MLW",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0xC42C30aC6Cc15faC9bD938618BcaA1a1FaE8501d",
+      "name": "NEAR",
+      "symbol": "NEAR",
+      "decimals": 24
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x07379565cD8B0CaE7c60Dc78e7f601b34AF2A21c",
+      "name": "nUSD",
+      "symbol": "nUSD",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0xEAdC3524f3F007cdC5104BF28663b1141D3e3127",
+      "name": "nUSD LP",
+      "symbol": "nUSD-LP",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0xD3E77C6e6921AeF85462242EF691579ae0df9b79",
+      "name": "ODO LPs",
+      "symbol": "ODO-LP",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x07b2055fBD17b601C780aEb3abF4C2B3a30c7aae",
+      "name": "oinfinance",
+      "symbol": "OIN",
+      "decimals": 8
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0xa302363A96E811795D9CD83039f33DE5764e0a84",
+      "name": "OIN",
+      "symbol": "OIN",
+      "decimals": 8
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x0fAD0ED848A7A16526E8a7574e418B015Dbf41B5",
+      "name": "PAD",
+      "symbol": "PAD",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x885f8CF6E45bdd3fdcDc644efdcd0AC93880c781",
+      "name": "NearPad Token",
+      "symbol": "PAD",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x184F2C422dc49d0DF6977e6079c73F731B7Bf94e",
+      "name": "PinkPea",
+      "symbol": "PEA",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x09C9D464b58d96837f8d8b6f4d9fE4aD408d3A4f",
+      "name": "Aurigami Token",
+      "symbol": "PLY",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0xe559092D2e80d9B1d91a641CE25bACC3cFdCF689",
+      "name": "pTRI",
+      "symbol": "pTRI",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0xdcD6D4e2B3e1D1E1E6Fa8C21C8A323DcbecfF970",
+      "name": "Rose Token",
+      "symbol": "ROSE",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x4463A118A2fB34640ff8eF7Fe1B3abAcd4aC9fB7",
+      "name": "Rose FRAX/Stables",
+      "symbol": "RoseFraxLP",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0xfF79D5bff48e1C01b722560D6ffDfCe9FC883587",
+      "name": "Rose DAI/USDC/USDT",
+      "symbol": "RoseStablesLP",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x94A7644E4D9CA0e685226254f88eAdc957D3c263",
+      "name": "Rose UST/Stables",
+      "symbol": "RoseUSTLP",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x983945a8bA4480a93cF19d3a0b0968728BE0cAE9",
+      "name": "Staked Empyrean",
+      "symbol": "sEMPYR",
+      "decimals": 9
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0xFC56694aB428E7B4A03b8299B502D4598D945217",
+      "name": "Scorefam",
+      "symbol": "SFT",
+      "decimals": 8
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x68e401B61eA53889505cc1366710f733A60C2d41",
+      "name": "SHITZU",
+      "symbol": "SHITZU",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x9D6fc90b25976E40adaD5A3EdD08af9ed7a21729",
+      "name": "SPOLAR",
+      "symbol": "SPOLAR",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x8A7feB26ee5b202804AC11Dd5a739A945C5De11d",
+      "name": "Staked Aurora Token",
+      "symbol": "stAUR",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0xb01d35D469703c6dc5B369A1fDfD7D6009cA397F",
+      "name": "Staked Aurora Token",
+      "symbol": "stAUR",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0xe23d2289FBca7De725DC21a13fC096787A85e16F",
+      "name": "Staked Rose Tokens",
+      "symbol": "stRose",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x03B666f3488a7992b2385B12dF7f35156d7b29cD",
+      "name": "Trisolaris LP Token",
+      "symbol": "TLP",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x18Ced1FAAE97CFE15612892ff79c1DcB0adA329a",
+      "name": "Trisolaris LP Token",
+      "symbol": "TLP",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x21663A338D0271e2772083D25d85DdE2EB21A26f",
+      "name": "Trisolaris LP Token",
+      "symbol": "TLP",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x398d1414BE1e481Fc1A23dB8Ed78f0146f6c0189",
+      "name": "Trisolaris LP Token",
+      "symbol": "TLP",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x4767694542D0841A0F5d1a3fdef0B9e7E062d202",
+      "name": "Trisolaris LP Token",
+      "symbol": "TLP",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x50638dEAeabCd40ce2eB055c797464f48b6B77e8",
+      "name": "Trisolaris LP Token",
+      "symbol": "TLP",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x8F2794f2ddB13caCd6D5c32CBB84744e02f3b3e1",
+      "name": "Trisolaris LP Token",
+      "symbol": "TLP",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0xce82589AdCC5E07D20DA955631895018f26CB79a",
+      "name": "Trisolaris LP Token",
+      "symbol": "TLP",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x07C4da0E6c3A97d37840f3b01564641aDC5D5629",
+      "name": "TPLS",
+      "symbol": "TPLS",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0xFa94348467f64D5A457F75F8bc40495D33c65aBB",
+      "name": "Trisolaris",
+      "symbol": "TRI",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x60527a2751A827ec0Adf861EfcAcbf111587d748",
+      "name": "TRIPOLAR",
+      "symbol": "TRIPOLAR",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0xb82Ca5670719a1c6EC7e90dFcB330fF851263563",
+      "name": "USD Coupon Token (https://meson.fi)",
+      "symbol": "UCT",
+      "decimals": 4
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x87BCC091d0A7F9352728100268Ac8D25729113bB",
+      "name": "Trisolaris USDC/USDT/USN",
+      "symbol": "USD TLP",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x267Bbe6b340788367fc183E12F469991C25E03aD",
+      "name": "USDC",
+      "symbol": "USDC",
+      "decimals": 6
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x27D388A42666547eC423212aB79EA6Ed57d6D211",
+      "name": "USD Coin",
+      "symbol": "USDC",
+      "decimals": 6
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x65BA97aF37f1A5fCba5B4A949256ad9ED67ACd3c",
+      "name": "USD Coin",
+      "symbol": "USDC",
+      "decimals": 6
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x3fADE6094373f7A91A91D4607b226791fB3BCEAf",
+      "name": "Trisolaris USDC/USDT",
+      "symbol": "USDC/USDT TLP",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x16d8a41A70889C0Af1166b5DACC0b48485893d0a",
+      "name": "Tether USD",
+      "symbol": "USDT",
+      "decimals": 6
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x99090Ec7413523B1a3bDD8787E808B7e5e6b3307",
+      "name": "USDT",
+      "symbol": "USDT",
+      "decimals": 6
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x4988a896b1227218e4A686fdE5EabdcAbd91571f",
+      "name": "Tether USD",
+      "symbol": "USDT.e",
+      "decimals": 6
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x5183e1B1091804BC2602586919E6880ac1cf2896",
+      "name": "USN",
+      "symbol": "USN",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x17bC24b9bDD8A3E7486E3C3458a5954412F2ff60",
+      "name": "Virtual Reality Asset",
+      "symbol": "VRA",
+      "decimals": 4
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x7faA64Faf54750a2E3eE621166635fEAF406Ab22",
+      "name": "WannaSwap",
+      "symbol": "WANNA",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x5205c30bf2E37494F8cF77D2c19C6BA4d2778B9B",
+      "name": "WannaX",
+      "symbol": "WANNAx",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x89841a91e5B821C546D3c7266c56E11f785DE94C",
+      "name": "Wrapped BTC",
+      "symbol": "WBTC",
+      "decimals": 8
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0xE4e4aEae79d35bF823E02a4874135627928A5913",
+      "name": "WBTC Token",
+      "symbol": "WBTC",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0xC9BdeEd33CD01541e1eeD10f90519d2C06Fe3feB",
+      "name": "Wrapped Ether",
+      "symbol": "WETH",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x3c4D7cba081B735e835cDcb851f22b467858b7CD",
+      "name": "WannaSwap LP Token",
+      "symbol": "wLP",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x99ec8F13b2AFeF5eC49073B9D20df109D25F78c0",
+      "name": "Wootrade Network",
+      "symbol": "WOO",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0xCb5ca495254cB6E06235C3d9Ad21Aa7ecFE8993A",
+      "name": "WUSDT",
+      "symbol": "WUSDT",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x788BA01f8E2b87c08B142DB46F82094e0bdCad4F",
+      "name": "xABR",
+      "symbol": "xABR",
+      "decimals": 18
+    },
+    {
+      "chainId": 1313161554,
+      "address": "0x802119e4e253D5C19aA06A5d567C5a41596D6803",
+      "name": "TriBar",
+      "symbol": "xTRI",
+      "decimals": 18
+    }
+  ]
+}
